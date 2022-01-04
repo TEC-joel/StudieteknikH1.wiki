@@ -21,6 +21,20 @@ Forskellige udviklingsmodeller til forskellige situationer.
 ***
 
 ### scrum (agil udviklingsmodel) - elementer
+![](https://github.com/TEC-joel/StudieteknikH1/blob/20737ccefed20fe3b84e393394c1e97861c392f5/scrumartefakter.png)
+[Scrum guide](https://scrumguides.org/docs/scrumguide/v1/Scrum-Guide-DK.pdf)
+### Backlog
+### Product backlog (eksempel)
+![](https://github.com/TEC-joel/StudieteknikH1/blob/20737ccefed20fe3b84e393394c1e97861c392f5/productbacklog.png)
+### Sprint backlog
+![](https://github.com/TEC-joel/StudieteknikH1/blob/20737ccefed20fe3b84e393394c1e97861c392f5/sprintbacklog.png)
+### Forskellige typer
+![](https://github.com/TEC-joel/StudieteknikH1/blob/20737ccefed20fe3b84e393394c1e97861c392f5/forskelligebacklog.png)
+
+***
+### User story (backlog element)
+
+
 
 
 
