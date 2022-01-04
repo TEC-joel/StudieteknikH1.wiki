@@ -23,6 +23,7 @@ Forskellige udviklingsmodeller til forskellige situationer.
 ### scrum (agil udviklingsmodel) - elementer
 ![](https://github.com/TEC-joel/StudieteknikH1/blob/20737ccefed20fe3b84e393394c1e97861c392f5/scrumartefakter.png)
 [Scrum guide](https://scrumguides.org/docs/scrumguide/v1/Scrum-Guide-DK.pdf)
+
 [Artefakter i scrum](http://processus.dk/index.php/2021/03/29/artefakter-i-scrum/)
 ### Backlog
 ### Product backlog (eksempel)
