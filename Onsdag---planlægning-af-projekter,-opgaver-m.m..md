@@ -11,3 +11,6 @@ Forskellige udviklingsmodeller til forskellige situationer.
 
 [Statens it projektmodel](https://digst.dk/media/18236/01-vejledning-til-statens-it-projektmodel-v-11.pdf)
 
+### Vandfaldsmodel
+
+
