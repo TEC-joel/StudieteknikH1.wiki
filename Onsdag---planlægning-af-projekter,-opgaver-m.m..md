@@ -18,4 +18,9 @@ Forskellige udviklingsmodeller til forskellige situationer.
 ### Agil model
 ![](https://github.com/TEC-joel/StudieteknikH1/blob/bfe59590c292352b39c3145bce2dc1fbeda5761d/AgilModel.png)
 
+***
+
+### scrum (agil udviklingsmodel) - elementer
+
+
 
