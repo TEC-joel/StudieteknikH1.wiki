@@ -12,5 +12,10 @@ Forskellige udviklingsmodeller til forskellige situationer.
 [Statens it projektmodel](https://digst.dk/media/18236/01-vejledning-til-statens-it-projektmodel-v-11.pdf)
 
 ### Vandfaldsmodel
+![](https://github.com/TEC-joel/StudieteknikH1/blob/bfe59590c292352b39c3145bce2dc1fbeda5761d/Vandfaldsmodel.png)
+### V-model
+![](https://github.com/TEC-joel/StudieteknikH1/blob/bfe59590c292352b39c3145bce2dc1fbeda5761d/V-model.png)
+### Agil model
+![](https://github.com/TEC-joel/StudieteknikH1/blob/bfe59590c292352b39c3145bce2dc1fbeda5761d/AgilModel.png)
 
 
