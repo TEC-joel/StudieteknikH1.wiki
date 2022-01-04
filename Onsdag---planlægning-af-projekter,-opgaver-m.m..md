@@ -33,6 +33,12 @@ Forskellige udviklingsmodeller til forskellige situationer.
 
 ***
 ### User story (backlog element)
+![](https://github.com/TEC-joel/StudieteknikH1/blob/b485f393aa11259ca651213f42987fca5b211e10/userstory.png)
+
+User stories fra et biograf web-site.
+* Som en **Kunde**
+* Ønsker jeg **at se dagens program**
+* Så jeg kan **se hvad der går**
 
 
 
