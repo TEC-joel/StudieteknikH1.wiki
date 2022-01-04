@@ -5,4 +5,9 @@
 ![Fra hjemmesiden strandimprovement.dk](https://strandimprovement.dk/wp-content/uploads/2020/08/2-1024x622.jpg)
 
 ### Udviklingsmodeller/metoder
-Moderne 
+Forskellige udviklingsmodeller til forskellige situationer.
+
+![](https://github.com/TEC-joel/StudieteknikH1/blob/bb6ac5e4a39052ae63a4c2bede68f28da78a9ea3/ItUdviklingsmetoder.png)
+
+[Statens it projektmodel](https://digst.dk/media/18236/01-vejledning-til-statens-it-projektmodel-v-11.pdf)
+
