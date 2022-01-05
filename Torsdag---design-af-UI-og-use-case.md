@@ -17,4 +17,4 @@ Mere om de forskellige typer, med fokus på [wireframe](https://redweb.dk/aktuel
 ## Use case - diagram og beskrivelser
 Der er et eksempel på krav.spec. på ItsLearning.
 ### Use case diagram (uml standard)
-![](https://en.wikipedia.org/wiki/Use_case_diagram#/media/File:Use_case_restaurant_model.svg)
+![](https://github.com/TEC-joel/StudieteknikH1/blob/5b179de25176578eb0e86a34e76a425f73a1d160/usecasediagram.png)
