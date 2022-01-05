@@ -18,3 +18,5 @@ Mere om de forskellige typer, med fokus på [wireframe](https://redweb.dk/aktuel
 Der er et eksempel på krav.spec. på ItsLearning.
 ### Use case diagram (uml standard)
 ![](https://github.com/TEC-joel/StudieteknikH1/blob/5b179de25176578eb0e86a34e76a425f73a1d160/usecasediagram.png)
+### Use case beskrivelse
+![](https://github.com/TEC-joel/StudieteknikH1/blob/0233848d5afdeae75a0bcab1f9fe1b09879038b2/usecasebeskrivelse.png)
